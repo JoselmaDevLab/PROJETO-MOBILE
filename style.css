@@ -1,0 +1,154 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+
+.container{
+    height: 100vh;/*altura da tela*. Deve tomar o espaço total da tela*/
+    width: 100vw;/*largura da tela*. Deve tomar o espaço total da tela*/ 
+}
+
+.caixa-texto{
+    display: inline-block;
+    width: 60%;
+    margin-top: 381px;
+    padding-left: 136px;/*posição do texto*. A propriedade margin-top: 381px; adiciona uma margem de 381 pixels na parte superior do elemento, o que significa que o elemento será empurrado para baixo em relação ao topo da página. A propriedade padding-left: 136px; adiciona um preenchimento de 136 pixels à esquerda do conteúdo do elemento, o que significa que o conteúdo dentro do elemento terá um espaço extra de 136 pixels entre ele e a borda esquerda do elemento.*/
+    margin-top: 20%;/*posição do texto*. A propriedade margin-top: 30%; adiciona uma margem de 30% da altura da janela de visualização na parte superior do elemento, o que significa que o elemento será empurrado para baixo em relação ao topo da página. O valor percentual é relativo à altura da janela de visualização, então se a janela for redimensionada, a posição do elemento também será ajustada proporcionalmente.*/
+}
+
+.caixa-menu{
+    display: inline-block;
+    background-color: rgba(93,93,125,0.16);/*cor de fundo do menu*. O rgba é uma função que recebe os valores de vermelho, verde, azul e a opacidade (alpha) do elemento. O valor da opacidade varia de 0 a 1, onde 0 é totalmente transparente e 1 é totalmente opaco. No exemplo, a cor de fundo é um cinza claro com uma opacidade de 0.16, o que significa que ele é bastante transparente e permite que o conteúdo atrás dele seja visível.*/
+    height: 100vh;
+    width: 40%;
+    position: absolute;
+}
+
+img{
+    position: fixed;
+    top: 25%;
+    right: 130px;/*posição da imagem*. A propriedade position: fixed; fixa a imagem em relação à janela de visualização, o que significa que ela permanecerá no mesmo lugar mesmo quando o usuário rolar a página. A propriedade top: 25%; posiciona a imagem a 25% da altura da janela de visualização, enquanto a propriedade right: 130px; posiciona a imagem a 130 pixels da borda direita da janela de visualização.*/
+}
+
+h1{
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 80px;
+    color: #5D5D7D;
+    width: 368px;
+    height: 160px;
+}
+
+p{
+    width: 540px;
+    color: rgba(93,93,125,0.6);
+    font-size: 28px;
+    line-height: 48px;
+    font-weight: 400;
+    margin: 15px 0;/*Dessa forma, o elemento terá uma margem de 15 pixels na parte superior e inferior, e nenhuma margem nas laterais. O valor 0 para a margem lateral significa que não haverá espaço extra entre o elemento e os elementos adjacentes à esquerda e à direita.*/
+    
+}
+
+button{
+    width: 269px;
+    height: 62px;
+    background-color: #9499ea;
+    box-shadow: 0px 10px 24px rgba(148, 153, 234, 1); /*sombra do botão*. A propriedade box-shadow é usada para adicionar uma sombra ao elemento. No exemplo, a sombra tem um deslocamento horizontal de 0 pixels, um deslocamento vertical de 10 pixels, um desfoque de 24 pixels e uma cor rgba(148, 153, 234, 1), que é um tom de roxo claro com opacidade total (1). Isso cria uma sombra suave e difusa abaixo do botão, dando a ele um efeito de elevação.*/
+    color: white;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    
+}
+
+button:hover{
+    opacity: 0.8; /*efeito de hover no botão*. A propriedade opacity é usada para controlar a opacidade de um elemento. No exemplo, quando o usuário passa o mouse sobre o botão, a opacidade é reduzida para 0.8, o que significa que o botão se torna um pouco mais transparente. Isso cria um efeito visual que indica que o botão está interativo e pode ser clicado.*/
+}
+
+button:active{
+    opacity: 0.5; /*efeito de clique no botão*. A propriedade opacity é usada para controlar a opacidade de um elemento. No exemplo, quando o usuário clica no botão, a opacidade é reduzida para 0.6, o que significa que o botão se torna ainda mais transparente do que no estado de hover. Isso cria um efeito visual que indica que o botão está sendo pressionado, proporcionando feedback ao usuário sobre a interação.*/
+}
+
+a{
+    font-size: 28px;
+    line-height: 41px; /*espaçamento entre as linhas do menu*. A propriedade line-height é usada para controlar o espaçamento entre as linhas de texto. No exemplo, a linha-height: 41px; define um espaçamento de 41 pixels entre as linhas do menu, o que ajuda a criar uma aparência mais organizada e legível para os itens do menu.*/
+    color: #5D5D7D;
+    margin-right: 41px;/*espaçamento entre os itens do menu*. A propriedade margin-right: 41px; adiciona uma margem de 41 pixels à direita de cada item do menu, criando um espaçamento uniforme entre eles. Isso ajuda a melhorar a legibilidade e a estética do menu, evitando que os itens fiquem muito próximos uns dos outros.*/
+    cursor: pointer;
+}
+
+a:nth-child(2){
+    opacity: 0.4; /*item do menu com opacidade reduzida*. A pseudo-classe :nth-child(2) é usada para selecionar o segundo item do menu. A propriedade opacity: 0.4; reduz a opacidade desse item para 0.4, tornando-o mais transparente em comparação com os outros itens do menu. Isso pode ser usado para indicar que esse item está desativado ou não é tão importante quanto os outros itens do menu.*/
+}
+
+a:hover{
+    opacity: 0.4; /*efeito de hover nos itens do menu*. A propriedade opacity é usada para controlar a opacidade de um elemento. No exemplo, quando o usuário passa o mouse sobre um item do menu, a opacidade é reduzida para 0.8, o que significa que o item se torna um pouco mais transparente. Isso cria um efeito visual que indica que o item do menu está interativo e pode ser clicado.*/
+}
+
+a:active{
+    opacity: 0.8; /*efeito de clique nos itens do menu*. A propriedade opacity é usada para controlar a opacidade de um elemento. No exemplo, quando o usuário clica em um item do menu, a opacidade é reduzida para 0.6, o que significa que o item se torna ainda mais transparente do que no estado de hover. Isso cria um efeito visual que indica que o item do menu está sendo pressionado, proporcionando feedback ao usuário sobre a interação.*/
+}
+
+header{
+    margin: 24px 0 0 57px;/*posição do menu*. A propriedade margin: 24px 0 0 57px; define as margens do elemento header. O valor 24px é a margem superior, o valor 0 é a margem direita, o valor 0 é a margem inferior e o valor 57px é a margem esquerda. Isso significa que o menu terá uma margem de 24 pixels na parte superior, nenhuma margem na parte direita e inferior, e uma margem de 57 pixels na parte esquerda, posicionando-o adequadamente na página.*/
+}
+/*estilos para telas menores que 900px de largura*. A regra @media screen and (max-width: 900px) é uma consulta de mídia que aplica os estilos CSS dentro dela apenas quando a largura da tela do dispositivo for igual ou inferior a 900 pixels. 
+Isso é útil para criar um design responsivo, adaptando a aparência do site para diferentes tamanhos de tela, como em dispositivos móveis ou tablets. 
+significa: Quando a tela tiver no máximo 900 pixels de largura, aplique essas regras.*/
+@media screen and (max-width: 900px) {
+    .caixa-texto{
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .caixa-menu{
+        width: 100%;
+        height: auto;
+        display: block;
+        position:static;
+        padding: 40px;
+    }
+
+    img{
+        position: static;
+        width: 90%;
+    }
+
+     header{
+        display: none;    
+    }
+
+    h1{
+        font-size: 36px;
+        line-height: 52px;
+        width: auto;
+        margin: 50px 50px 0 50px;
+        text-align: center;
+    }
+
+    p{
+        width: auto;
+        margin: 15px 40px;
+        text-align: center;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    button{
+        display: block;
+        margin: 0 auto;
+    }
+
+
+    
+}
